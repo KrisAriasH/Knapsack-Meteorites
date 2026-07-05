@@ -51,7 +51,7 @@ El programa mostrará una tabla con: ID del meteorito, valor, peso y la posició
 ##  Estructura del proyecto
 
 ```
-equipo-5-master/
+    Knapsack-Meteorites/
 ├── Main.java           # Punto de entrada, flujo del programa
 ├── Telescopio.java     # Detección de bordes y manchas (flood fill)
 ├── Meteorito.java      # Modelo de un meteorito
